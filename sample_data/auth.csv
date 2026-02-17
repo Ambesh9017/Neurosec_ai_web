@@ -1,0 +1,8 @@
+timestamp,username,source_ip,source_hostname,dest_host,auth_method,status,privilege_level
+2026-02-15T08:00:00Z,john_smith,192.168.1.100,WORKSTATION-01,dc-01.corp.local,password,success,user
+2026-02-15T08:15:00Z,john_smith,192.168.1.100,WORKSTATION-01,file-server-01.corp.local,kerberos,success,user
+2026-02-15T08:30:00Z,john_smith,192.168.1.100,WORKSTATION-01,database-server-01.corp.local,password,success,admin
+2026-02-15T08:45:00Z,john_smith,192.168.1.100,WORKSTATION-01,admin-workstation.corp.local,kerberos,failed,domain_admin
+2026-02-15T09:00:00Z,john_smith,192.168.1.100,WORKSTATION-01,dc-01.corp.local,kerberos,success,domain_admin
+2026-02-15T09:15:00Z,john_smith,192.168.1.55,WORKSTATION-02,mail-server.corp.local,password,success,user
+2026-02-15T09:30:00Z,john_smith,203.0.113.50,EXTERNAL-VPN,dc-01.corp.local,vpn,success,user

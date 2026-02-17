@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2026-02-15T08:00:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "192.168.1.1",
+    "username": "john_smith",
+    "event_type": "login",
+    "severity": "low",
+    "description": "Successful login from office network",
+    "host": "user-desktop-01",
+    "process_name": "sshd",
+    "process_id": "2341"
+  },
+  {
+    "timestamp": "2026-02-15T08:15:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "10.0.0.50",
+    "username": "john_smith",
+    "event_type": "file_access",
+    "severity": "medium",
+    "description": "Access to sensitive financial data directory",
+    "host": "user-desktop-01",
+    "process_name": "explorer.exe",
+    "process_id": "1204"
+  },
+  {
+    "timestamp": "2026-02-15T08:30:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "10.0.0.20",
+    "username": "john_smith",
+    "event_type": "privilege_escalation",
+    "severity": "high",
+    "description": "Attempt to execute admin command line interface",
+    "host": "user-desktop-01",
+    "process_name": "cmd.exe",
+    "process_id": "3456"
+  },
+  {
+    "timestamp": "2026-02-15T08:45:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "10.0.0.75",
+    "username": "john_smith",
+    "event_type": "data_exfiltration",
+    "severity": "critical",
+    "description": "Large volume data transfer to external IP",
+    "host": "user-desktop-01",
+    "process_name": "7zr.exe",
+    "process_id": "4587"
+  },
+  {
+    "timestamp": "2026-02-15T09:00:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "10.0.0.110",
+    "username": "john_smith",
+    "event_type": "lateral_movement",
+    "severity": "high",
+    "description": "Suspicious network connection to database server",
+    "host": "user-desktop-01",
+    "process_name": "psexec.exe",
+    "process_id": "5698"
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "events": [
+    {
+      "timestamp": "2026-02-16T14:32:00Z",
+      "source": "SIEM",
+      "event_type": "Authentication Failure",
+      "severity": "critical",
+      "user": "john.doe@company.com",
+      "host": "WORKSTATION-042",
+      "description": "Multiple failed login attempts from unusual IP",
+      "source_ip": "192.168.1.5",
+      "destination_ip": "10.0.0.50",
+      "anomaly_score": 0.89,
+      "details": {
+        "attempt_count": 5,
+        "lockout_triggered": true,
+        "source_country": "Unknown"
+      }
+    },
+    {
+      "timestamp": "2026-02-16T14:35:20Z",
+      "source": "EDR",
+      "event_type": "Suspicious Process",
+      "severity": "critical",
+      "user": "john.doe@company.com",
+      "host": "WORKSTATION-042",
+      "description": "cmd.exe spawned from Excel.exe with suspicious arguments",
+      "process_name": "cmd.exe",
+      "parent_process": "EXCEL.EXE",
+      "anomaly_score": 0.91,
+      "details": {
+        "command_line": "net user admin *",
+        "privilege_level": "user",
+        "unsigned_binary": false,
+        "known_malware": false
+      }
+    },
+    {
+      "timestamp": "2026-02-16T14:37:45Z",
+      "source": "Firewall",
+      "event_type": "Outbound Connection",
+      "severity": "critical",
+      "user": "john.doe@company.com",
+      "host": "WORKSTATION-042",
+      "description": "Connection to known malicious IP address",
+      "destination_ip": "203.0.113.45",
+      "destination_port": 8080,
+      "anomaly_score": 0.94,
+      "details": {
+        "geolocation": "Unknown",
+        "threat_intel_match": true,
+        "category": "Command & Control",
+        "protocol": "HTTP"
+      }
+    },
+    {
+      "timestamp": "2026-02-16T13:15:00Z",
+      "source": "EDR",
+      "event_type": "Privilege Escalation",
+      "severity": "high",
+      "user": "jane.smith@company.com",
+      "host": "WORKSTATION-128",
+      "description": "Potential UAC bypass detected",
+      "process_name": "rundll32.exe",
+      "anomaly_score": 0.82,
+      "details": {
+        "target_privilege": "admin",
+        "method": "UAC bypass",
+        "success": true,
+        "event_id": 4688
+      }
+    },
+    {
+      "timestamp": "2026-02-16T13:18:30Z",
+      "source": "SIEM",
+      "event_type": "Network Share Access",
+      "severity": "high",
+      "user": "jane.smith@company.com",
+      "host": "WORKSTATION-129",
+      "description": "Admin share accessed on adjacent workstation",
+      "destination_host": "WORKSTATION-129",
+      "anomaly_score": 0.87,
+      "details": {
+        "share_type": "admin$",
+        "access_count": 3,
+        "files_accessed": 12,
+        "lateral_movement": true
+      }
+    },
+    {
+      "timestamp": "2026-02-16T11:45:00Z",
+      "source": "Firewall",
+      "event_type": "Data Exfiltration",
+      "severity": "high",
+      "user": "robert.wilson@company.com",
+      "host": "WORKSTATION-075",
+      "description": "Large volume of data transfer to external IP",
+      "destination_ip": "198.51.100.50",
+      "data_volume_mb": 2350,
+      "anomaly_score": 0.91,
+      "details": {
+        "time_of_day": "off-hours",
+        "typical_volume_mb": 50,
+        "encrypted": false,
+        "external_ip": true,
+        "whitelisted": false
+      }
+    }
+  ],
+  "stats": {
+    "total_events": 6,
+    "critical_count": 3,
+    "high_count": 3,
+    "average_anomaly_score": 0.89,
+    "time_range": {
+      "start": "2026-02-16T09:30:00Z",
+      "end": "2026-02-16T14:40:00Z"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "incidents": [
+    {
+      "id": "INC-2026-001",
+      "severity": "critical",
+      "status": "Active",
+      "title": "Unauthorized Credential Access",
+      "description": "Multiple failed login attempts followed by successful access from unusual IP address",
+      "timestamp": "2026-02-16T14:32:00Z",
+      "affected_hosts": [
+        "WORKSTATION-042",
+        "SERVER-DATABASE-01",
+        "FILE-SERVER-010"
+      ],
+      "affected_users": [
+        "john.doe@company.com",
+        "admin@company.com"
+      ],
+      "fidelity_score": 0.92,
+      "cyber_score": 0.89,
+      "neuro_score": 0.88
+    },
+    {
+      "id": "INC-2026-002",
+      "severity": "high",
+      "status": "Investigating",
+      "title": "Lateral Movement Detected",
+      "description": "Suspicious process execution and privilege escalation attempts on internal network",
+      "timestamp": "2026-02-16T13:15:00Z",
+      "affected_hosts": [
+        "WORKSTATION-128",
+        "WORKSTATION-129",
+        "SERVER-APPLICATION-03"
+      ],
+      "affected_users": [
+        "jane.smith@company.com"
+      ],
+      "fidelity_score": 0.78,
+      "cyber_score": 0.82,
+      "neuro_score": 0.71
+    },
+    {
+      "id": "INC-2026-003",
+      "severity": "high",
+      "status": "Investigating",
+      "title": "Data Exfiltration Pattern",
+      "description": "Large data transfer detected to external IP during off-hours",
+      "timestamp": "2026-02-16T11:45:00Z",
+      "affected_hosts": [
+        "WORKSTATION-075"
+      ],
+      "affected_users": [
+        "robert.wilson@company.com"
+      ],
+      "fidelity_score": 0.85,
+      "cyber_score": 0.91,
+      "neuro_score": 0.76
+    },
+    {
+      "id": "INC-2026-004",
+      "severity": "medium",
+      "status": "Monitoring",
+      "title": "Unusual Process Behavior",
+      "description": "Anomalous process spawning and command-line execution detected",
+      "timestamp": "2026-02-16T10:20:00Z",
+      "affected_hosts": [
+        "WORKSTATION-092"
+      ],
+      "affected_users": [
+        "emily.johnson@company.com"
+      ],
+      "fidelity_score": 0.62,
+      "cyber_score": 0.68,
+      "neuro_score": 0.58
+    },
+    {
+      "id": "INC-2026-005",
+      "severity": "medium",
+      "status": "Monitoring",
+      "title": "Firewall Policy Violation",
+      "description": "Traffic to restricted domains and ports detected from internal network",
+      "timestamp": "2026-02-16T09:33:00Z",
+      "affected_hosts": [
+        "WORKSTATION-043"
+      ],
+      "affected_users": [
+        "michael.brown@company.com"
+      ],
+      "fidelity_score": 0.58,
+      "cyber_score": 0.65,
+      "neuro_score": 0.48
+    },
+    {
+      "id": "INC-2026-006",
+      "severity": "low",
+      "status": "Closed",
+      "title": "Configuration Change",
+      "description": "System configuration modified outside change management process",
+      "timestamp": "2026-02-15T16:45:00Z",
+      "affected_hosts": [
+        "SERVER-UTILITY-02"
+      ],
+      "affected_users": [
+        "admin@company.com"
+      ],
+      "fidelity_score": 0.42,
+      "cyber_score": 0.45,
+      "neuro_score": 0.38
+    }
+  ]
+}

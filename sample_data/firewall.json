@@ -1,0 +1,57 @@
+[
+  {
+    "timestamp": "2026-02-15T08:00:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "8.8.8.8",
+    "source_port": 52341,
+    "dest_port": 53,
+    "protocol": "UDP",
+    "action": "allow",
+    "bytes_in": 512,
+    "bytes_out": 256
+  },
+  {
+    "timestamp": "2026-02-15T08:15:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "10.0.0.50",
+    "source_port": 52342,
+    "dest_port": 445,
+    "protocol": "TCP",
+    "action": "allow",
+    "bytes_in": 1024000,
+    "bytes_out": 512000
+  },
+  {
+    "timestamp": "2026-02-15T08:30:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "203.0.113.100",
+    "source_port": 52343,
+    "dest_port": 22,
+    "protocol": "TCP",
+    "action": "block",
+    "bytes_in": 0,
+    "bytes_out": 0
+  },
+  {
+    "timestamp": "2026-02-15T08:45:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "198.51.100.50",
+    "source_port": 52344,
+    "dest_port": 443,
+    "protocol": "TCP",
+    "action": "allow",
+    "bytes_in": 500000000,
+    "bytes_out": 250000000
+  },
+  {
+    "timestamp": "2026-02-15T09:00:00Z",
+    "source_ip": "192.168.1.100",
+    "dest_ip": "203.0.113.200",
+    "source_port": 52345,
+    "dest_port": 1433,
+    "protocol": "TCP",
+    "action": "block",
+    "bytes_in": 0,
+    "bytes_out": 0
+  }
+]
